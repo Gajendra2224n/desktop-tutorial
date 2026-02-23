@@ -1,0 +1,1 @@
+day,weather , temperature,humidity, wind,play  footbool1,sunny,hot,high,weak,no2,sunny,hot,high,strong,no3,cloudy,hot,high,weak,yes4,rain,mild,high,weak,yes5,rain,cool,normal,weak,yes6,rain,cool,normal,strong,no7,cloudy,cool,normal,strong,yes8,sunny,mild,high,weak,no9,sunny,cool,normal,weak,yes
